@@ -5,8 +5,39 @@
   <subtitle>What changed in Trust &amp; Safety and why it matters: Steven Macchia on child safety, age assurance, automation and platform compliance. An archive to read, not just a list of links.</subtitle>
   <link href="https://stevenmacchia.com/writing/feed.xml" rel="self"/>
   <link href="https://stevenmacchia.com/writing/"/>
-  <updated>2026-10-22T12:24:20.970Z</updated>
+  <updated>2026-10-26T17:49:36.742Z</updated>
   <author><name>Steven Macchia</name><email>stevenamacchia@gmail.com</email></author>
+  <entry>
+    <id>https://stevenmacchia.com/writing/mexico-s-age-check-decree-build-to-the-strictest-bar-you-face/</id>
+    <title>Mexico's age-check decree: build to the strictest bar you face</title>
+    <link href="https://stevenmacchia.com/writing/mexico-s-age-check-decree-build-to-the-strictest-bar-you-face/"/>
+    <published>2026-10-26T17:49:36.742Z</published>
+    <updated>2026-10-26T17:49:36.742Z</updated>
+    <summary>Mexico's presidential decree, in force since October 14, 2026, requires platforms, video games and app stores included, to use age checks that go beyond self-declaration, start new accounts on the strictest settings and give parents supervision tools, with a report due within 30 days. With no two markets asking for quite the same thing, build one approach to age assurance and child defaults to the strictest bar you face.</summary>
+    <content type="html">&lt;p&gt;Mexico now requires platforms to verify users' ages and protect minors by default, video games and app stores included. It came by presidential decree, in force since October 14.&lt;/p&gt;
+&lt;p&gt;New accounts start on the strictest privacy and security settings, parents get supervision tools, and a birthday typed into a form isn't an age check on its own. Platforms have 30 days to report what they've done.&lt;/p&gt;
+&lt;p&gt;That puts Mexico on a growing list of markets that expect real age checks and safer settings for kids. No two of them ask for quite the same thing, and a team that ships a patch per country ends up with a tangle nobody can explain.&lt;/p&gt;
+&lt;p&gt;I think the better bet is one approach to age assurance and child defaults, built to the strictest bar you face. Each level of assurance unlocks only what it can support, and most users never feel the limits.&lt;/p&gt;
+&lt;p&gt;Much of the decree is work a mature program already does - but younger platforms won't resolve until &amp;quot;something happens&amp;quot; (a 24/7 contact for prosecutors, keeping evidence after a takedown). The age check is the hard part, and it touches every new account.&lt;/p&gt;
+&lt;p&gt;The decree has no penalty regime yet, and the president has said a law with sanctions could follow if platforms don't comply. The November 13 deadline is real anyway.&lt;/p&gt;
+&lt;p&gt;If you have users in Mexico, that work starts this NOW.&lt;/p&gt;
+&lt;p&gt;#TrustAndSafety #ChildSafety #AgeAssurance #Compliance #GamingSafety&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/a-t-and-s-policy-gets-tested-every-day-on-cases-nobody-wrote-into-it/</id>
+    <title>A T&amp;S policy gets tested every day, on cases nobody wrote into it</title>
+    <link href="https://stevenmacchia.com/writing/a-t-and-s-policy-gets-tested-every-day-on-cases-nobody-wrote-into-it/"/>
+    <published>2026-10-23T15:10:30.445Z</published>
+    <updated>2026-10-23T15:10:30.445Z</updated>
+    <summary>A policy only works once it's built into reviewer guidance, product requirements and enforcement tools, and it's never finished: the edge cases reviewers hit every week should flow back into regular updates, each with a recorded reason. The test is consistency, the same call on the same case whoever reviews it and whoever's account it is, which the EU's Digital Services Act also expects.</summary>
+    <content type="html">&lt;p&gt;A T&amp;amp;S policy gets tested every day, on cases nobody wrote into it.&lt;/p&gt;
+&lt;p&gt;It only works once it's in the hands of the people and tools making the calls. That means reviewer guidance with real examples, product requirements, and enforcement logic built into the tools. (And there's some great products building this in to their reasoning right now.)&lt;/p&gt;
+&lt;p&gt;And it's never finished. New features ship, abuse changes, and reviewers hit edge cases every week. Those edge cases are the best source of policy updates you'll get, so give them a way to flow back up. Update the guidance on a regular schedule and write down why each change was made.&lt;/p&gt;
+&lt;p&gt;The test is consistency. Same case, same call, no matter who reviews it or whose account it is. That includes big creators and top spenders.&lt;/p&gt;
+&lt;p&gt;Regulators expect this now too. The EU's Digital Services Act says providers have to apply their terms in a &amp;quot;diligent, objective and proportionate manner&amp;quot; (Article 14(4)).&lt;/p&gt;
+&lt;p&gt;As a T&amp;amp;S leader, you own both the policy and how it plays out. You should be able to walk your CEO or general counsel through it, case by case and in the numbers.&lt;/p&gt;
+&lt;p&gt;#TrustAndSafety #ContentModeration #Leadership #Compliance&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://stevenmacchia.com/writing/how-small-can-a-t-and-s-team-get-now-that-ai-tools-are-this-good/</id>
     <title>How small can a T&amp;S team get now that AI tools are this good?</title>
@@ -475,29 +506,5 @@
 &lt;p&gt;AI lets Trust &amp;amp; Safety teams operate at a scale manual review never could. Deciding where automated action ends and human judgment begins is the harder design problem.&lt;/p&gt;
 &lt;p&gt;My default: where a wrong decision can't be reversed, or a user's safety is at risk, a human owns the call. In those cases, automation prepares the case and a person closes it.&lt;/p&gt;
 &lt;p&gt;#TrustAndSafety #ContentModeration #ResponsibleAi&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/you-can-t-moderate-your-way-out-of-a-systems-problem/</id>
-    <title>You can't moderate your way out of a systems problem</title>
-    <link href="https://stevenmacchia.com/writing/you-can-t-moderate-your-way-out-of-a-systems-problem/"/>
-    <published>2026-09-18T19:06:56.160Z</published>
-    <updated>2026-09-18T19:06:56.160Z</updated>
-    <summary>Treating Trust &amp; Safety mainly as an operations function is a mistake. Reputation, history, age and behavior signals belong in one risk model, automation needs clear limits, and safety belongs in the product architecture from the start.</summary>
-    <content type="html">&lt;p&gt;One of the biggest mistakes companies make with Trust &amp;amp; Safety is treating it primarily as an operations function.&lt;/p&gt;
-&lt;p&gt;Hire moderators. Write policies. Build escalation queues. Respond when something goes wrong.&lt;/p&gt;
-&lt;p&gt;Those things are necessary.&lt;/p&gt;
-&lt;p&gt;But at scale, you cannot moderate your way out of a systems problem.&lt;/p&gt;
-&lt;p&gt;Trust &amp;amp; Safety has to become part of the product architecture. That means moving beyond individual moderation decisions and designing systems that understand risk across the entire user journey.&lt;/p&gt;
-&lt;p&gt;Reputation, account history, age, behavioral signals, content signals, prior enforcement, and appeals should not exist as disconnected workflows. They should inform a broader risk model that helps determine how the platform responds.&lt;/p&gt;
-&lt;p&gt;The same is true for automation. The challenge is not simply building a classifier or automating more moderation decisions. It is knowing where automation should act, where it should escalate, and where human judgment is worth the cost.&lt;/p&gt;
-&lt;p&gt;Over the last several years, I’ve worked across moderation operations, policy, child safety, investigations, compliance, and product.&lt;/p&gt;
-&lt;p&gt;The biggest lesson I’ve taken from that work is that mature Trust &amp;amp; Safety programs are not built around a moderation queue.&lt;/p&gt;
-&lt;p&gt;They are built around systems.&lt;/p&gt;
-&lt;p&gt;Reputation systems that change how risk is evaluated. AI-assisted moderation that surfaces content and behavior humans would otherwise never see. OCR, audio transcription, behavioral signals, and content classification working together instead of operating as isolated tools.&lt;/p&gt;
-&lt;p&gt;Policy translated into product requirements, enforcement logic, and measurable outcomes. And human review reserved for the places where context and judgment actually matter.&lt;/p&gt;
-&lt;p&gt;Trust &amp;amp; Safety will always require strong operations.&lt;/p&gt;
-&lt;p&gt;But the future of the field is not simply better moderation.&lt;/p&gt;
-&lt;p&gt;It is designing products where safety is part of the architecture from the beginning.&lt;/p&gt;
-&lt;p&gt;That intersection between Trust &amp;amp; Safety, AI, policy, and product is where I’ve spent much of my career, and it’s something I plan to write about more here.&lt;/p&gt;</content>
   </entry>
 </feed>
