@@ -140,8 +140,13 @@ const EXTRA_CSS = `
 `;
 
 /* ---------- Page shell ---------- */
-function shell({title, description, canonical, bodyClass, jsonLd, body, ogImage, extraScript}) {
+// SEO (2026-12-12): search snippets show about 155 characters, so meta descriptions are cut at a word; titles drop the name suffix when they'd run long
+const metaDesc = s => { s = String(s).replace(/\s+/g, " ").trim(); if(s.length <= 155) return s; const cut = s.slice(0, 154); return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:.\s]+$/, "") + "…"; };
+const metaTitle = t => (t + ` · ${NAME}`).length <= 70 ? `${t} · ${NAME}` : t;
+const PERSON = {"@type": "Person", "@id": `${HOME}/#person`, name: NAME, url: `${HOME}/`};
+function shell({title, description, canonical, bodyClass, jsonLd, body, ogImage, extraScript, ogType = "article"}) {
   const img = ogImage || `${HOME}/og-image.png`;
+  description = metaDesc(description);
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -151,11 +156,11 @@ function shell({title, description, canonical, bodyClass, jsonLd, body, ogImage,
 <meta name="description" content="${esc(description)}">
 <meta name="author" content="${NAME}">
 <link rel="canonical" href="${canonical}">
-<meta property="og:type" content="article"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
+<meta property="og:type" content="${ogType}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}"><meta property="og:image" content="${img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${img}">
 <meta name="theme-color" content="#6D5DF6">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <script>(function(){try{var t=(localStorage.getItem("tswb:theme")||"").replace(/"/g,"");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}})()</script>
 ${ICON}
 ${ANALYTICS}
@@ -332,7 +337,7 @@ const searchScript = `<script>
 
 fs.writeFileSync(path.join(SITE, "writing", "index.html"), shell({
   title: `Writing · ${NAME}`, description: wdesc, canonical: WRITING, bodyClass: "wr", body: indexBody, extraScript: searchScript,
-  jsonLd: {"@context": "https://schema.org", "@type": "CollectionPage", name: `Writing · ${NAME}`, url: WRITING, description: wdesc}
+  ogType: "website", jsonLd: {"@context": "https://schema.org", "@type": "CollectionPage", name: `Writing · ${NAME}`, url: WRITING, description: wdesc, author: PERSON}
 }));
 
 /* ---------- writing/<topic-slug>/index.html ---------- */
@@ -356,7 +361,8 @@ ${ps.map(p => postRow(p)).join("\n")}
   </div></section>`;
   fs.writeFileSync(path.join(dir, "index.html"), shell({
     title: `${topic} · Writing · ${NAME}`, description: desc, canonical: topicHref(topic), bodyClass: "wr", body,
-    jsonLd: {"@context": "https://schema.org", "@type": "CollectionPage", name: `${topic} · Writing`, url: topicHref(topic), description: desc}
+    ogType: "website", jsonLd: {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", name: `${topic} · Writing`, url: topicHref(topic), description: desc, author: PERSON},
+      {"@type": "BreadcrumbList", itemListElement: [{"@type": "ListItem", position: 1, name: NAME, item: `${HOME}/`}, {"@type": "ListItem", position: 2, name: "Writing", item: WRITING}, {"@type": "ListItem", position: 3, name: topic, item: topicHref(topic)}]}]}
   }));
   topicPages++;
 }
@@ -422,13 +428,13 @@ ${rel.map(o => postRow(o)).join("\n")}
     </ol>
   </div></section>` : ""}`;
   fs.writeFileSync(path.join(dir, "index.html"), shell({
-    title: `${p.title} · ${NAME}`, description: p.point, canonical, bodyClass: "wr", body, ogImage,
-    jsonLd: {
-      "@context": "https://schema.org", "@type": "Article", headline: p.title, description: p.point,
+    title: metaTitle(p.title), description: p.point, canonical, bodyClass: "wr", body, ogImage,
+    jsonLd: {"@context": "https://schema.org", "@graph": [{
+      "@type": "Article", headline: p.title, description: p.point,
       datePublished: p.date, dateModified: p.engagement_checked || p.date,
-      author: {"@type": "Person", name: NAME, url: `${HOME}/`}, publisher: {"@type": "Person", name: NAME},
+      author: PERSON, publisher: PERSON,
       mainEntityOfPage: canonical, image: ogImage || `${HOME}/og-image.png`
-    }
+    }, {"@type": "BreadcrumbList", itemListElement: [{"@type": "ListItem", position: 1, name: NAME, item: `${HOME}/`}, {"@type": "ListItem", position: 2, name: "Writing", item: WRITING}, {"@type": "ListItem", position: 3, name: p.topic, item: topicHref(p.topic)}, {"@type": "ListItem", position: 4, name: p.title, item: canonical}]}]}
   }));
 }
 fs.writeFileSync(SLUGS_PATH, JSON.stringify(slugsStore, null, 2) + "\n"); // cardHash updated above
