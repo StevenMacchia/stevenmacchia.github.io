@@ -5,8 +5,75 @@
   <subtitle>What changed in Trust &amp; Safety and why it matters: Steven Macchia on child safety, age assurance, automation and platform compliance. An archive to read, not just a list of links.</subtitle>
   <link href="https://stevenmacchia.com/writing/feed.xml" rel="self"/>
   <link href="https://stevenmacchia.com/writing/"/>
-  <updated>2026-10-26T17:49:36.742Z</updated>
+  <updated>2026-12-05T13:12:02.921Z</updated>
   <author><name>Steven Macchia</name><email>stevenamacchia@gmail.com</email></author>
+  <entry>
+    <id>https://stevenmacchia.com/writing/most-companies-see-only-one-stage-of-a-harm/</id>
+    <title>Most companies see only one stage of a harm</title>
+    <link href="https://stevenmacchia.com/writing/most-companies-see-only-one-stage-of-a-harm/"/>
+    <published>2026-12-05T13:12:02.921Z</published>
+    <updated>2026-12-05T13:12:02.921Z</updated>
+    <summary>Scams and sextortion move across a dating app or game, a messaging app and a bank, so each company sees one stage and reports small numbers. Every company in the chain should recognize the harm, intervene and share signals, with one named executive and one quarterly number: the share of confirmed cases traced past its own product.</summary>
+    <content type="html">&lt;p&gt;Most companies see only one stage of a harm, and that is how serious problems get reported to leadership as small ones.&lt;/p&gt;
+&lt;p&gt;A romance scam often begins with a DM or a dating match, moves to a messaging app, and ends at a bank or a crypto exchange. Sextortion follows the same path, from a game or a DM to gift cards or a payment app.&lt;/p&gt;
+&lt;p&gt;The dating app sees a conversation that ended early. The bank sees a single transfer to a new payee. Each team measures its own stage, and each one reports low numbers.&lt;/p&gt;
+&lt;p&gt;Regulators have stopped accepting that picture. From March 31, 2027, banks, telcos and social platforms in Australia fall under the same scam law, with fines of up to A$50 million.&lt;/p&gt;
+&lt;p&gt;Three responsibilities could sit with every company in that chain, whatever the others do.&lt;/p&gt;
+&lt;p&gt;We have to recognize the harm as it passes through our product. We have to intervene at that point, with a warning, a payment hold, or a report that reaches a trained person. And we have to share what we know with the next company in the chain and act on what they send us.&lt;/p&gt;
+&lt;p&gt;None of this has to be built from scratch anymore. The moderation and detection tooling available today is amazing, and a small team can now cover ground that used to take a large one at reasonable costs that won’t even break a startups bank.&lt;/p&gt;
+&lt;p&gt;None of this has to be built in-house anymore. The moderation tooling a company can buy and plug in today is amazing, and it lets a small team cover ground that used to take a large one.&lt;/p&gt;
+&lt;p&gt;It still needs one named executive and one quarterly number: the share of confirmed cases the company traced past its own product. If that number is zero, leadership is seeing a fraction of the harm.&lt;/p&gt;
+&lt;p&gt;Each of those cases is a person who lost their savings or a child who was threatened. Leadership should be asking what happened to them.&lt;/p&gt;
+&lt;p&gt;If you need help with this, DM me and let’s set up a meeting. 🤝&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/this-week-reporting-click-counts-ai-labels-grok-in-court-and-age-check-retries/</id>
+    <title>This week: reporting click counts, AI labels, Grok in court and age-check retries</title>
+    <link href="https://stevenmacchia.com/writing/this-week-reporting-click-counts-ai-labels-grok-in-court-and-age-check-retries/"/>
+    <published>2026-12-02T14:28:35.668Z</published>
+    <updated>2026-12-02T14:28:35.668Z</updated>
+    <summary>Meta's DSA settlement on reporting flows, new EU AI Act duties, New Mexico's suit against xAI, the UK's stance on political deepfakes and eSafety's open investigations show regulators getting specific about product design: click counts, labels and how many retries an age check allows.</summary>
+    <content type="html">&lt;p&gt;Here’s what caught my eye in Trust &amp;amp; Safety this week:&lt;/p&gt;
+&lt;p&gt;1) Meta settled with the EU instead of taking a DSA fine. Reporting illegal content on Facebook and Instagram goes from as many as 20 clicks down to two. If regulators are counting clicks in your reporting flow, it's worth counting them yourself.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eFG3Q8VA&quot;&gt;https://lnkd.in/eFG3Q8VA&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;2) As of today, the EU AI Act bans nudifier apps and AI-generated CSAM, and AI-generated content now has to carry machine-readable labels. Fines run up to €35M or 7% of turnover, so labelling can't stay on the roadmap for later.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eCvpSmkW&quot;&gt;https://lnkd.in/eCvpSmkW&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;3) New Mexico's AG sued xAI and Elon Musk, alleging Grok generated CSAM and non-consensual explicit images without real safeguards or age checks. State AGs are going after generative AI with consumer protection law, and your red-teaming notes could end up as evidence.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/e3fkW2_t&quot;&gt;https://lnkd.in/e3fkW2_t&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;4) The UK government turned down a ban on deepfakes of politicians, saying there's no reliable way yet to detect AI-generated content. For now, platform policy is doing most of the work on election deepfakes.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eE5xcZBb&quot;&gt;https://lnkd.in/eE5xcZBb&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;5) Australia's eSafety says its investigations into Meta, TikTok, Snap and YouTube under the under-16 ban are still open. One named concern is letting kids retry age checks until they pass. Age assurance gets judged by how easy it is to get around.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/edjcRV7N&quot;&gt;https://lnkd.in/edjcRV7N&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Regulators are getting very specific about product design now: click counts, labels, how many retries an age check allows. These are decisions T&amp;amp;S teams are making every day.&lt;/p&gt;
+&lt;p&gt;#TrustAndSafety #ContentModeration #DigitalServicesAct #AISafety #ChildSafety #OnlineSafety&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/regulators-want-proof-your-controls-work/</id>
+    <title>Regulators want proof your controls work</title>
+    <link href="https://stevenmacchia.com/writing/regulators-want-proof-your-controls-work/"/>
+    <published>2026-11-23T14:42:42.362Z</published>
+    <updated>2026-11-23T14:42:42.362Z</updated>
+    <summary>Ofcom, a UK survey of teens, Brazil's adoption of the DTSP Safe Framework and EU work on games point the same way: regulators want to know how well a control works, how often it gets beaten, and who owns that number.</summary>
+    <content type="html">&lt;p&gt;Trust &amp;amp; Safety has had a busy month.&lt;/p&gt;
+&lt;p&gt;Ofcom said out loud that no age check is completely kid-proof. A UK survey found about a third of teens have gotten around one. Brazil made the DTSP Safe Framework a national standard. And the EU is working on rules that ask games to show their age checks hold up.&lt;/p&gt;
+&lt;p&gt;The common thread is proof. Regulators want to know how well a control works, how often it gets beaten, and who owns that number. Trying your best no longer cut it and you need concrete proof that you’re continually trying to improve your systems and make things better on your platforms.&lt;/p&gt;
+&lt;p&gt;That's a healthy shift. Writing down what a control misses is the first step to getting things fixed, for taking it a step further and acting on your postmortem is what will keep enormous fines from drowning your company in the next few years.&lt;/p&gt;
+&lt;p&gt;Lots changing in this field right now, and I'm excited for what comes next - both for myself and in the field of Trust &amp;amp; Safety&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/ofcom-s-csam-rules-move-past-hash-matching-and-the-work-lands-on-reviewers/</id>
+    <title>Ofcom's CSAM rules move past hash matching, and the work lands on reviewers</title>
+    <link href="https://stevenmacchia.com/writing/ofcom-s-csam-rules-move-past-hash-matching-and-the-work-lands-on-reviewers/"/>
+    <published>2026-11-20T12:59:12.456Z</published>
+    <updated>2026-11-20T12:59:12.456Z</updated>
+    <summary>Ofcom's new measures ask the biggest platforms and file-sharing services to detect child sexual abuse material that isn't on any hash list. A classifier flag needs three reviewer calls (apparent age, offender or victim, recently produced), so settle reviewer load per real case and who owns the thresholds before launch.</summary>
+    <content type="html">&lt;p&gt;Ofcom's CSAM update on Monday goes past hash matching. File sharing services and the biggest social platforms will need automated detection for abuse material that isn't on any list yet, probably from early 2027.&lt;/p&gt;
+&lt;p&gt;Most of the new work lands on review teams. A hash match points to a file someone has already verified. A classifier flag arrives with a score and no history, and a trained reviewer has to make three calls on it. The first is apparent age, which gets hard quickly with older teens and AI-generated imagery.&lt;/p&gt;
+&lt;p&gt;The second is whether the uploader is an offender or a victim, because a teenager being extorted over their own image needs support and a ban makes their situation worse. The third is whether it looks recently produced. Material that isn't on any list can mean a child is being abused now, and those cases need to go to the front of the queue and to law enforcement quickly.&lt;/p&gt;
+&lt;p&gt;While that review happens the file stays hidden from other users and preserved, and once a reviewer confirms it the report goes out straight away.&lt;/p&gt;
+&lt;p&gt;Two things are worth settling before launch. One is how many flagged items a reviewer will have to open per real case, since a low threshold pushes that number up and reviewers are the ones who absorb it. The other is who owns the thresholds, how changes get signed off, and where the reasoning is recorded, because Ofcom will ask.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eP8sMJ5i&quot;&gt;https://lnkd.in/eP8sMJ5i&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://stevenmacchia.com/writing/mexico-s-age-check-decree-build-to-the-strictest-bar-you-face/</id>
     <title>Mexico's age-check decree: build to the strictest bar you face</title>
@@ -432,79 +499,5 @@
 &lt;p&gt;Grooming in games rarely shows up in a single message. It builds over weeks through friend requests, gifted in-game currency, requests to keep things private, and eventually a push to move to another app. Moderation that reviews messages one at a time misses most of that.&lt;/p&gt;
 &lt;p&gt;So the protections most likely to work act earlier and look at patterns. Roblox now requires a facial age check to use chat, and adults can't message users under 16 by default. That limits who can reach a child in the first place. And because the riskiest step happens off-platform, sharing warning signs between platforms matters too. The Tech Coalition's Lantern program was built for that, and Roblox and Discord were among its founding members.&lt;/p&gt;
 &lt;p&gt;The gaming companies that make real progress here will be the ones that measure how often risky contact is prevented, alongside how much content gets removed.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/a-banned-account-is-not-a-closed-case/</id>
-    <title>A banned account is not a closed case</title>
-    <link href="https://stevenmacchia.com/writing/a-banned-account-is-not-a-closed-case/"/>
-    <published>2026-09-25T14:41:54.720Z</published>
-    <updated>2026-09-25T14:41:54.720Z</updated>
-    <summary>Online enticement is a pattern of contact, not a file, and is now mandatory to report. The hard call is the account: ban visibly, or restrict quietly while the network is mapped.</summary>
-    <content type="html">&lt;p&gt;Online enticement is now one of the fastest-growing categories NCMEC tracks. In 2025, the CyberTipline received 1.4 million enticement reports, up more than 150% from the year before. Part of that jump comes from the REPORT Act making enticement mandatory to report, and that's the point: platforms are now expected to report behavior, not just files.&lt;/p&gt;
-&lt;p&gt;That changes the enforcement problem. Much of CSAM detection is built around content you can hash and match. Enticement is a pattern of contact over time, and the decisions around it are harder, including when and how visibly to act on an account.&lt;/p&gt;
-&lt;p&gt;Detection is starting to catch up. Thorn has added a grooming label to its conversation-level classifier, Roblox has open-sourced Sentinel, the system it uses to surface early grooming patterns in chat, and companies like Aiba are building behavioral detection for various online communites. Thats great progress, but for platforms - means will facing harder account decision more often, not less.&lt;/p&gt;
-&lt;p&gt;Timing matters because of how offenders operate. Thorn's 2022 grooming research found that nearly two in three minors had been invited by an online-only contact to move a conversation to a private chat on a different platform, and groomers routinely use that move to isolate victims. A visible ban on one platform doesn't end that relationship, and it can speed up the move to a place where no one is watching.&lt;/p&gt;
-&lt;p&gt;None of this argues for leaving harmful material up. Content comes down, gets preserved, and gets reported, and a child in immediate danger comes first. NCMEC escalated more than 53,000 urgent or imminent-danger reports to law enforcement last year.&lt;/p&gt;
-&lt;p&gt;The judgment call is on the account: act immediately and visibly, or restrict quietly while investigations maps linked accounts and law enforcement decides what it needs. Immature programs default to the ban because it's the only lever their tooling gives them, and it looks like success on a dashboard. In practice, the offender returns on a fresh account with none of the history that flagged them, linked accounts go unexamined, and the child is still reachable wherever the conversation already moved.&lt;/p&gt;
-&lt;p&gt;The industry is building the other half. Through the Tech Coalition's Lantern program, participating companies had shared more than 2 million signals by the end of 2025, supporting over 350,000 enforcement actions across platforms. If offenders work across services, a single platform's ban is one move in a longer sequence, and the response has to be coordinated to match.&lt;/p&gt;
-&lt;p&gt;A banned account is not a closed case. In enticement work, speed isn't the standard. A safe child and a fully mapped network are.&lt;/p&gt;
-&lt;p&gt;#ChildSafety #TrustAndSafety #ResponsibleAI&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/appeal-overturns-the-early-warning-for-automation/</id>
-    <title>Appeal overturns: the early warning for automation</title>
-    <link href="https://stevenmacchia.com/writing/appeal-overturns-the-early-warning-for-automation/"/>
-    <published>2026-09-24T14:48:33.759Z</published>
-    <updated>2026-09-24T14:48:33.759Z</updated>
-    <summary>Overturned appeals show drift weeks before anything else. Automation expands only where its overturn rate matches human review, and changes roll back when the rate moves.</summary>
-    <content type="html">&lt;p&gt;As more enforcement moves to automation, one of the most important questions a Trust &amp;amp; Safety leader can answer is how quickly they'd know if the system started getting things wrong.&lt;/p&gt;
-&lt;p&gt;Most programs already have one of the best early-warning signals for this and don't treat it that way: the decisions users contest and win.&lt;/p&gt;
-&lt;p&gt;Broken out by policy area, enforcement source, market etc., appeal overturn data shows where guidance is unclear, where automated decisions hold up worse than human review, where language and context are getting lost, and where a model has drifted. It often shows drift weeks before anything else does.&lt;/p&gt;
-&lt;p&gt;That makes it something you can govern with. A few rules I'd put in place:&lt;/p&gt;
-&lt;p&gt;- Automation doesn't expand into a new policy area until its overturn rate is at or below human review.&lt;/p&gt;
-&lt;p&gt;- Every model or threshold change gets an overturn baseline before launch and a check (x) weeks after. If the rate moves past an agreed limit, the change rolls back.&lt;/p&gt;
-&lt;p&gt;- When a policy area stays above its overturn target, the first thing reviewed is the guidance itself, before anyone looks at reviewer performance.&lt;/p&gt;
-&lt;p&gt;This signal has limits. It only measures over-enforcement, since nobody contests the harm you missed, so it needs to sit next to prevalence sampling. And appeal rates vary by market, so a low overturn rate where few people appeal isn't automatically good news.&lt;/p&gt;
-&lt;p&gt;Automation in T&amp;amp;S isn't slowing down. The programs that handle it well will be the ones that decide in advance what earns automation more scope - and what takes that scope away.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/activity-is-easy-to-measure-impact-is-harder/</id>
-    <title>Activity is easy to measure. Impact is harder.</title>
-    <link href="https://stevenmacchia.com/writing/activity-is-easy-to-measure-impact-is-harder/"/>
-    <published>2026-09-23T16:38:43.784Z</published>
-    <updated>2026-09-23T16:38:43.784Z</updated>
-    <summary>A 40% jump in removals could mean better detection, more harm or over-enforcement. Report outcome metrics next to operational ones, and tell leadership when they disagree.</summary>
-    <content type="html">&lt;p&gt;If your team took down 40% more harmful content last quarter than the quarter before, is that good news?&lt;/p&gt;
-&lt;p&gt;Most Trust &amp;amp; Safety teams would present it that way. The honest answer is that you don't know yet.&lt;/p&gt;
-&lt;p&gt;It could mean detection improved. It could mean harm on the platform grew. It could mean automation got more aggressive, and legitimate users are paying for it.&lt;/p&gt;
-&lt;p&gt;Volume alone can't tell you which.&lt;/p&gt;
-&lt;p&gt;This is one of the most common gaps in how T&amp;amp;S programs report to leadership. We measure how much work the system does, like removals, reports actioned, automation rate, and time to decision. Those numbers are easy to produce, and they almost always go up and to the right.&lt;/p&gt;
-&lt;p&gt;But what gets measured gets resourced. When a program is rewarded for activity, it optimizes for activity.&lt;/p&gt;
-&lt;p&gt;The metrics that matter are harder to build:&lt;/p&gt;
-&lt;p&gt;- Is exposure to severe harm going down?&lt;/p&gt;
-&lt;p&gt;- After enforcement, do bad actors stop, or just come back on new accounts?&lt;/p&gt;
-&lt;p&gt;- Are we catching high-risk behavior earlier?&lt;/p&gt;
-&lt;p&gt;- What are appeals telling us about where our policy or automation is wrong?&lt;/p&gt;
-&lt;p&gt;Operational metrics show the machine is running. Outcome metrics show it's working. A mature program reports both, and is willing to tell leadership when they disagree. That's the real leadership test. It takes discipline to walk into a business review and say, &amp;quot;Our numbers are up, and I'm not convinced we're safer.&amp;quot;&lt;/p&gt;
-&lt;p&gt;But that's the conversation that earns credibility, directs investment to the right places, and keeps Trust &amp;amp; Safety from being judged like a cost center measured by throughput.&lt;/p&gt;
-&lt;p&gt;Activity is easy to measure. Impact is harder.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/automation-rate-isn-t-a-measure-of-maturity/</id>
-    <title>Automation rate isn't a measure of maturity</title>
-    <link href="https://stevenmacchia.com/writing/automation-rate-isn-t-a-measure-of-maturity/"/>
-    <published>2026-09-21T13:22:14.043Z</published>
-    <updated>2026-09-21T13:22:14.043Z</updated>
-    <summary>Automate as much as the evidence supports. Where a wrong decision can't be reversed or someone's safety is at risk, automation prepares the case and a person closes it.</summary>
-    <content type="html">&lt;p&gt;Automation rate is a useful efficiency metric, but it isn't a measure of maturity. It counts the decisions humans didn't have to make, not whether those decisions were correct.&lt;/p&gt;
-&lt;p&gt;The goal I work toward is automating as much decision-making as the evidence supports, and reserving human judgment for cases where context, severity, or the cost of error requires it.&lt;/p&gt;
-&lt;p&gt;A classifier alone can not yet make that determination. The system also has to weigh confidence, severity, user history, behavioral signals, prior enforcement, reputation, age-related risk, and the consequences of a wrong decision.&lt;/p&gt;
-&lt;p&gt;Those inputs determine the response: automated enforcement where the evidence is clear; friction, deprioritization, or distribution limits where it is less certain; additional signals where a decision isn't yet supportable; and human review where the cost of an error is too high.&lt;/p&gt;
-&lt;p&gt;Consider what a single high-confidence score can describe: a credible threat, hyperbole between acquaintances, or a survivor recounting their own experience. The score is the same. The appropriate action is not. That is why decisions in child safety, credible threats, exploitation, and self-harm can't yet rest on model confidence alone.&lt;/p&gt;
-&lt;p&gt;The programs I've seen work best didn't measure success by how much review they eliminated. They looked at decision accuracy, cost per decision, and appeal overturn rate, along with whether reviewer time was concentrated where judgment mattered most.&lt;/p&gt;
-&lt;p&gt;Where the line between automated and human decisions sits also determines how much harmful material reviewers are exposed to. Designing it well includes limiting that exposure through rotation and support.&lt;/p&gt;
-&lt;p&gt;AI lets Trust &amp;amp; Safety teams operate at a scale manual review never could. Deciding where automated action ends and human judgment begins is the harder design problem.&lt;/p&gt;
-&lt;p&gt;My default: where a wrong decision can't be reversed, or a user's safety is at risk, a human owns the call. In those cases, automation prepares the case and a person closes it.&lt;/p&gt;
-&lt;p&gt;#TrustAndSafety #ContentModeration #ResponsibleAi&lt;/p&gt;</content>
   </entry>
 </feed>
