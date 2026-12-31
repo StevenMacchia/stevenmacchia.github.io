@@ -5,8 +5,178 @@
   <subtitle>What changed in Trust &amp; Safety and why it matters: Steven Macchia on child safety, age assurance, automation and platform compliance. An archive to read, not just a list of links.</subtitle>
   <link href="https://stevenmacchia.com/writing/feed.xml" rel="self"/>
   <link href="https://stevenmacchia.com/writing/"/>
-  <updated>2026-12-05T13:12:02.921Z</updated>
+  <updated>2026-12-31T21:35:44.219Z</updated>
   <author><name>Steven Macchia</name><email>stevenamacchia@gmail.com</email></author>
+  <entry>
+    <id>https://stevenmacchia.com/writing/show-ten-contested-posts-to-your-ceo-product-and-legal-separately/</id>
+    <title>Show ten contested posts to your CEO, product and legal, separately</title>
+    <link href="https://stevenmacchia.com/writing/show-ten-contested-posts-to-your-ceo-product-and-legal-separately/"/>
+    <published>2026-12-31T21:35:44.219Z</published>
+    <updated>2026-12-31T21:35:44.219Z</updated>
+    <summary>Most executives can't say what they want from safety in the abstract, so moderators end up deciding it. Take ten posts the team argued about, ask the CEO, product and legal separately whether each stays up, write policy where they agree, and settle the rest together before asking for budget.</summary>
+    <content type="html">&lt;p&gt;In my experience, most executives can't tell you what they want from safety. I don't blame them, it's a hard question in the abstract. Everyone wants the platform to be safe, nobody wants to over-moderate, and then the meeting ends.&lt;/p&gt;
+&lt;p&gt;It still gets decided though. A moderator decides it on a Tuesday night with a full queue, and a different moderator decides it the other way on Wednesday.&lt;/p&gt;
+&lt;p&gt;So before your 2027 plans lock, pull ten posts from this year that your team argued about. Take the names off, show them to your CEO, product and legal separately, and ask each of them if it stays up.&lt;/p&gt;
+&lt;p&gt;Where they agree, you've got a policy you can write down. Where they don't, get it settled in January with all of them in the room. Until you do, your moderators are the ones settling it, and their grading comes from consistency.&lt;/p&gt;
+&lt;p&gt;I'd do this before asking for any budget. It's an easier conversation once they've seen how hard the calls are.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/retire-content-removed-as-the-headline-number/</id>
+    <title>Retire &quot;content removed&quot; as the headline number</title>
+    <link href="https://stevenmacchia.com/writing/retire-content-removed-as-the-headline-number/"/>
+    <published>2026-12-29T16:04:29.765Z</published>
+    <updated>2026-12-29T16:04:29.765Z</updated>
+    <summary>Removals go up for good and bad reasons, and they work against you at budget time. Open with three numbers instead: how many people saw harm before you got to it, how often you were wrong, and what happens to users after they get harassed or scammed.</summary>
+    <content type="html">&lt;p&gt;I'd like to retire &amp;quot;content removed&amp;quot; as the headline number in safety reporting next year.&lt;/p&gt;
+&lt;p&gt;I get why everyone uses it. It's big, it goes up, and it fits on a slide. But when it goes up 40%, was that better detection, more bad behavior, or a rule that's catching people it shouldn't? Your CFO doesn't know, and if they ask, there's a decent chance you don't either.&lt;/p&gt;
+&lt;p&gt;It also quietly works against you at budget time. You removed more with the same team, so why would you need a bigger one?&lt;/p&gt;
+&lt;p&gt;If I only got three numbers in front of an exec team they'd be these:&lt;/p&gt;
+&lt;p&gt;• How many people saw the bad stuff before we got to it&lt;/p&gt;
+&lt;p&gt;• How often we were wrong, using appeals and a weekly sample we check by hand&lt;/p&gt;
+&lt;p&gt;• What happens to users after they get harassed or scammed, and how many of them leave&lt;/p&gt;
+&lt;p&gt;The last one is a pain to build and you'll need someone from data to help you. I'd still start there, because it's the only one that ties safety to something the CEO already cares about.&lt;/p&gt;
+&lt;p&gt;Keep counting removals, regulators will want them anyway. I just wouldn't open the meeting with it.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/california-s-age-signal-means-you-now-know-how-old-your-users-are/</id>
+    <title>California's age signal means you now know how old your users are</title>
+    <link href="https://stevenmacchia.com/writing/california-s-age-signal-means-you-now-know-how-old-your-users-are/"/>
+    <published>2026-12-28T14:51:37.439Z</published>
+    <updated>2026-12-28T14:51:37.439Z</updated>
+    <summary>From January 1, 2027, California's Digital Age Assurance Act (AB 1043) has the operating system pass an age range to apps, and an app that receives it is treated as knowing. Decide where the signal lands, what the product does with an under-13 result, and what happens when it disagrees with the birthday on file.</summary>
+    <content type="html">&lt;p&gt;On Friday a lot of apps in California are going to start finding out how old their users are, and I don't think everyone's ready for what comes with that.&lt;/p&gt;
+&lt;p&gt;The new law (AB 1043, the Digital Age Assurance Act) has the phone or computer ask for age at setup and pass an age range to your app when you request it. You're required to request it. Existing installs get until July 1.&lt;/p&gt;
+&lt;p&gt;Time to have a high level conversation about KNOWLEDGE with the exec team. Once you get that signal, you're treated as actually knowing the age range, even if you ignore it. So &amp;quot;our terms say you have to be 13&amp;quot; gets a lot weaker when your own system has been told that the user is 11.&lt;/p&gt;
+&lt;p&gt;I'd search for answers to these...asap:&lt;/p&gt;
+&lt;p&gt;- Where does the signal land, and does T&amp;amp;S get to see it?&lt;/p&gt;
+&lt;p&gt;- What happens in the product when it says under 13? Today, not in the roadmap version.&lt;/p&gt;
+&lt;p&gt;- What do we do when it disagrees with the birthday they gave us at signup?&lt;/p&gt;
+&lt;p&gt;One for legal too. The law says you can only use the signal to comply with applicable law, so ask before somebody in growth or even safety builds something else on top of it.&lt;/p&gt;
+&lt;p&gt;If nobody can tell you who owns this, congratulations, it's probably you.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/bans-are-for-a-short-list-everyone-else-needs-a-reputation-system/</id>
+    <title>Bans are for a short list. Everyone else needs a reputation system</title>
+    <link href="https://stevenmacchia.com/writing/bans-are-for-a-short-list-everyone-else-needs-a-reputation-system/"/>
+    <published>2026-12-22T20:11:35.266Z</published>
+    <updated>2026-12-22T20:11:35.266Z</updated>
+    <summary>Grooming, real threats, hate and cheating rings should be banned quickly. For the player who gets mouthy after a loss, a reputation system works better: behavior follows the account, voice goes before the account does, and people are told why and given a way back. Bring the retention of the players on the receiving end.</summary>
+    <content type="html">&lt;p&gt;When a game has a toxicity problem, sooner or later someone in leadership asks why you're not banning more people.&lt;/p&gt;
+&lt;p&gt;I came up in gaming, and I think bans are the right call for a pretty short list. Grooming, real threats, hate, cheating rings. Those people should be gone, and quickly.&lt;/p&gt;
+&lt;p&gt;The guy who gets mouthy after a bad loss is different. Ban him and he's back on a new account tonight, except now he's annoyed and you've lost his history. Or he doesn't come back, and you've lost a paying player (and revenue) over something a 24 hour mute probably would have handled.&lt;/p&gt;
+&lt;p&gt;I'd rather put that effort into a reputation system. Your behavior follows you, you lose voice before you lose your account, and if you keep it up you get matched with people who play the same way you do. Everyone else's games get better and you keep most of your players.&lt;/p&gt;
+&lt;p&gt;It has problems. The low reputation pool can get ugly, and if you don't tell people why they're in it they'll assume the game is broken. So tell them, and give them a way out.&lt;/p&gt;
+&lt;p&gt;When you take it to your exec team, bring the retention of the players on the receiving end. That's the number I'd want them looking at, and hardly anyone asks for it. We need to normalize ROI for safety and different intervention methods.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/defaults-decide-whether-grooming-starts/</id>
+    <title>Defaults decide whether grooming starts</title>
+    <link href="https://stevenmacchia.com/writing/defaults-decide-whether-grooming-starts/"/>
+    <published>2026-12-21T15:26:40.387Z</published>
+    <updated>2026-12-21T15:26:40.387Z</updated>
+    <summary>Meta committed to Ofcom to hide UK teens' friend and follower lists and switch off connection suggestions for them, because lists and suggestions are how offenders find children. Before adding chat, check who can see a group's members, whether strangers can message them, and whether the app suggests people to each other.</summary>
+    <content type="html">&lt;p&gt;The most useful anti-grooming change I’ve seen this year doesn’t involve a classifier.&lt;/p&gt;
+&lt;p&gt;Meta agreed with Ofcom, the UK regulator, to hide the friend and follower lists of 13 to 17 year olds on Facebook and Instagram, in both directions, and to switch off connection suggestions for them.&lt;/p&gt;
+&lt;p&gt;The first wave was due to land this month, with the rest early next year.&lt;/p&gt;
+&lt;p&gt;Ofcom’s reasoning is that lists and suggestions are how offenders find kids, and the kids around them. Grooming tends to start with discovery, long before there’s a message anyone could flag.&lt;/p&gt;
+&lt;p&gt;Plenty of apps are adding chat right now, and most of them will copy the defaults of whatever they used as a reference. So check three things. Can anyone see who’s in a group or a channel? Can a stranger message a member without any prior connection? Does your app suggest people to each other, and does it know which users are kids?&lt;/p&gt;
+&lt;p&gt;Those settings usually get decided by whoever built chat in the first sprint. They do more for grooming risk than any message model you bolt on later. Moderation catches the conversation. Defaults decide whether it starts.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eKjUgR8E&quot;&gt;https://lnkd.in/eKjUgR8E&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/build-chat-for-the-stricter-regulator-while-the-courts-decide/</id>
+    <title>Build chat for the stricter regulator while the courts decide</title>
+    <link href="https://stevenmacchia.com/writing/build-chat-for-the-stricter-regulator-while-the-courts-decide/"/>
+    <published>2026-12-18T19:36:59.153Z</published>
+    <updated>2026-12-18T19:36:59.153Z</updated>
+    <summary>States are suing the CFTC over who regulates sports event contracts. If you're building chat on one of these platforms, build the version where the states win: records a gambling regulator can ask for, problem-gambling signals you saw and acted on, and compliance in the room before launch.</summary>
+    <content type="html">&lt;p&gt;About two dozen states sued the CFTC this week to stop its new prediction market rule. If you’re building chat on one of these platforms, don’t wait for the court to tell you who your regulator is.&lt;/p&gt;
+&lt;p&gt;The CFTC, the federal regulator for futures and swaps, wants to decide contract by contract which event contracts are allowed, starting February 8. The states, including Ohio, New York and Minnesota, say sports contracts are gambling and belong to them.&lt;/p&gt;
+&lt;p&gt;That fight will take a while. And since every app on the internet is turning in to a UGC platform now, build a version where the state wins.&lt;/p&gt;
+&lt;p&gt;Your chat logs may one day be read by a gambling regulator, and gambling regulators ask about problem gambling, about kids, and whether you can produce the records. That's the part engineering forgets about.&lt;/p&gt;
+&lt;p&gt;Someone saying they need to win back their rent is a responsible gaming signal. You want to show you saw it and acted, not that a toxicity model scored it as polite.&lt;/p&gt;
+&lt;p&gt;The teams getting this right bring compliance in before the chat launches. The rest meet them after the first records request.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/the-uk-s-under-16-rules-pick-the-age-check-last/</id>
+    <title>The UK's under-16 rules: pick the age check last</title>
+    <link href="https://stevenmacchia.com/writing/the-uk-s-under-16-rules-pick-the-age-check-last/"/>
+    <published>2026-12-17T19:45:06.164Z</published>
+    <updated>2026-12-17T19:45:06.164Z</updated>
+    <summary>The UK's draft under-16 regulations define restricted services by design features, not by name, and cover accounts that already exist. Decide first whether you're in scope, what happens to existing accounts, and who owns the edge cases, then choose the check.</summary>
+    <content type="html">&lt;p&gt;The headlines on the UK's new under-16 rules are about which age checks count. I think picking the check is the easy part.&lt;/p&gt;
+&lt;p&gt;On 8 December the UK laid draft regulations that would stop under-16s holding accounts on what it calls &amp;quot;restricted services&amp;quot;, using &amp;quot;highly effective&amp;quot; age checks. Two days later the UK regulator, Ofcom, opened a consultation on guidance naming four checks it thinks work at 16: photo ID matching, banking information, digital identity services and facial age estimation.&lt;/p&gt;
+&lt;p&gt;Two details matter more than the check. First, the regulations don't name platforms. They define restricted services by design features, like infinite feeds, engagement metrics and recommendation algorithms, with a closed list of exemptions. If your product has those features, don't assume this is only about the big social apps. Read the definition yourself.&lt;/p&gt;
+&lt;p&gt;Second, the accounts you already have. Under-16s with existing accounts have to be blocked from the first day the duties apply, currently expected to be 26 May. What happens to a 15-year-old with two years of posts and friends on your platform? What does a 17-year-old who fails facial age estimation do next, and how fast is that appeal?&lt;/p&gt;
+&lt;p&gt;Pick the check last. Decide first whether you're in scope, what happens to existing accounts, and who owns the edge cases. Consultation responses are due 27 January, so there's still time to say so.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/six-predictions-for-online-safety-in-2027/</id>
+    <title>Six predictions for online safety in 2027</title>
+    <link href="https://stevenmacchia.com/writing/six-predictions-for-online-safety-in-2027/"/>
+    <published>2026-12-15T14:38:07.059Z</published>
+    <updated>2026-12-15T14:38:07.059Z</updated>
+    <summary>Age becomes an ongoing signal, enforcement notices get specific, &quot;we're a small team&quot; stops working as a defense, and people stay in the loop where stakes are highest. Two bolder ones: AI becomes the first place many kids disclose abuse, and an AI product gets its first major penalty under an online safety law.</summary>
+    <content type="html">&lt;p&gt;It’s that time of year again. Six predictions for online safety in 2027. Four I feel good about and two that are a little more bold.&lt;/p&gt;
+&lt;p&gt;Macc’s 4 Predictions:&lt;/p&gt;
+&lt;p&gt;Age becomes an ongoing signal. A single check at sign-up will keep losing ground to age estimates that update as an account behaves, with protections that adjust when the estimate changes.&lt;/p&gt;
+&lt;p&gt;Enforcement notices get specific. A user who gets actioned will see what they posted, which rule it broke and why, written for that case, where today most people get a link to the policy. The models making the decision can explain it, and people who understand a decision tend to appeal less and repeat it less.&lt;/p&gt;
+&lt;p&gt;&amp;quot;We're a small team&amp;quot; stops working as a defense. In 2027 a regulator will fine a small platform and say plainly in the decision that affordable tooling existed and the company chose not to use it. Once good moderation can be bought and switched on in a week, the bar for reasonable effort goes up for everyone.&lt;/p&gt;
+&lt;p&gt;People stay in the loop where the stakes are highest. Reports about a child in danger, credible threats and appeals will still end with a person, supported by much better tooling than they had a year ago. Normal moderator jobs will continue to decline while specialist roles will continue to harness more responsibility. Investigation, high risk and technical expertise will be preferred with experience in sensitive content areas.&lt;/p&gt;
+&lt;p&gt;The two bold ones:&lt;/p&gt;
+&lt;p&gt;AI becomes the first place (many) kids disclose abuse. Children tell a chatbot things they have never told an adult, because it is always there and it never reacts badly (well, it shouldn’t but red teamers find loopholes daily). In 2027 at least one legislature will propose giving AI products a duty to report, the way teachers and doctors have one. Legislation around responsibilities here will start to move quickly.&lt;/p&gt;
+&lt;p&gt;Following up on that -&lt;/p&gt;
+&lt;p&gt;An AI product gets its first major penalty under an online safety law. Regulators will treat what a chatbot says to a child the same way they treat what an adult user says to a child. AI companies will end up building what platforms built: age signals, escalation paths, and people reviewing the conversations a model flags as a child at risk or a user in crisis.&lt;/p&gt;
+&lt;p&gt;Looking forward to checking these next December.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/weekend-reading-tiktok-s-teen-rating-in-texas-under-14-accounts-in-massachusetts-and-four-uk-age-checks/</id>
+    <title>Weekend reading: TikTok's teen rating in Texas, under-14 accounts in Massachusetts and four UK age checks</title>
+    <link href="https://stevenmacchia.com/writing/weekend-reading-tiktok-s-teen-rating-in-texas-under-14-accounts-in-massachusetts-and-four-uk-age-checks/"/>
+    <published>2026-12-12T13:25:39.532Z</published>
+    <updated>2026-12-12T13:25:39.532Z</updated>
+    <summary>A Texas court order against TikTok's teen age rating (now on hold while TikTok appeals), a Massachusetts law on accounts for under-14s, the four age checks Ofcom's draft guidance names for the UK's under-16 rules, Roblox's Section 230 argument and UK plans for AI chatbots.</summary>
+    <content type="html">&lt;p&gt;What I'm reading this weekend in Trust &amp;amp; Safety ☕️ :&lt;/p&gt;
+&lt;p&gt;- A Texas judge ordered TikTok to drop its teen age rating. The court said its child safety claims didn't match how well it actually spots minors and screens content. TikTok appealed within hours.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/efPf4Htb&quot;&gt;https://lnkd.in/efPf4Htb&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;- Massachusetts lawmakers passed a ban on social media accounts for kids under 14, even with a parent's permission.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eJZ7p6VX&quot;&gt;https://lnkd.in/eJZ7p6VX&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;- Ofcom named the four age checks it will accept for the UK's under-16 ban: photo ID matching, bank checks, digital ID wallets and facial age estimation. Self-declaration and parental consent don't count.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eJuPnFKM&quot;&gt;https://lnkd.in/eJuPnFKM&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;- Roblox asked a federal judge to toss a child safety suit, arguing Section 230 covers claims about failing to moderate.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/ezmH4NUp&quot;&gt;https://lnkd.in/ezmH4NUp&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;- The UK wants standalone AI chatbots covered by the Online Safety Act.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://lnkd.in/eQy69WWS&quot;&gt;https://lnkd.in/eQy69WWS&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/the-volume-moved-to-the-models-and-the-judgment-stayed-with-people/</id>
+    <title>The volume moved to the models and the judgment stayed with people</title>
+    <link href="https://stevenmacchia.com/writing/the-volume-moved-to-the-models-and-the-judgment-stayed-with-people/"/>
+    <published>2026-12-12T00:28:36.948Z</published>
+    <updated>2026-12-12T00:28:36.948Z</updated>
+    <summary>A team of three can launch with round-the-clock coverage that used to take a large review team. What the tooling doesn't replace is judgment: escalating a child in danger, reading an appeal, and spotting a new kind of abuse before there's data to train on.</summary>
+    <content type="html">&lt;p&gt;Random gym thoughts on T&amp;amp;S:&lt;/p&gt;
+&lt;p&gt;A few years ago, real coverage on text, images and video around the clock took a large review team, and most small companies went without until something went wrong. Today a team of three can launch with it on day one. Models make the first decision on most content in seconds, in dozens of languages, and they do not get tired at 4am.&lt;/p&gt;
+&lt;p&gt;That is a big deal for small platforms. Safety used to be something a company grew into, and now it can be there from the first user.&lt;/p&gt;
+&lt;p&gt;What the tooling does not replace is the part that was always the hardest. Someone still has to take the case where a child may be in danger and get it to NCMEC or law enforcement properly. Someone has to read the appeal from a user who was wrongly actioned. And the first time a new kind of abuse shows up, it is usually a person who spots that something is off, long before there is enough data to train on.&lt;/p&gt;
+&lt;p&gt;So the three people on that small team spend their days differently than reviewers did five years ago. Less time goes to the obvious cases, and more goes to escalations, appeals and the strange ones. The volume moved to the models and the judgment stayed with people.&lt;/p&gt;
+&lt;p&gt;That feels like the right split to me, and it is a good time to be building in this space.&lt;/p&gt;
+&lt;p&gt;DMs are open for anyone who wants to talk Trust &amp;amp; Safety&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>https://stevenmacchia.com/writing/holiday-sign-ups-a-volume-problem-the-tooling-can-carry/</id>
+    <title>Holiday sign-ups: a volume problem the tooling can carry</title>
+    <link href="https://stevenmacchia.com/writing/holiday-sign-ups-a-volume-problem-the-tooling-can-carry/"/>
+    <published>2026-12-10T12:58:55.998Z</published>
+    <updated>2026-12-10T12:58:55.998Z</updated>
+    <summary>New phones and consoles bring a wave of first-time accounts, many of them children, while most of the team is off. Tooling now makes the first decision on most content in seconds, so the people on call can spend their time on the few cases that need judgment.</summary>
+    <content type="html">&lt;p&gt;Some thoughts on the holidays, since they are a few weeks out.&lt;/p&gt;
+&lt;p&gt;December 25 is one of the biggest sign-up days of the year. New phones and consoles come out of the box in the morning, and by the afternoon a platform has a wave of first-time accounts, many of them kids, while most of the team is off.&lt;/p&gt;
+&lt;p&gt;A few years ago that made for a hard week. Coverage was a staffing question, and thin staffing meant slower responses on the one day the newest and youngest users showed up.&lt;/p&gt;
+&lt;p&gt;That has changed a lot. Moderation tooling is good enough now that the first decision on most content happens in seconds, on December 25 the same as any Tuesday in March. A sign-up spike is mostly a volume number, and the people on call spend their time on the small set of cases that need human judgment.&lt;/p&gt;
+&lt;p&gt;The holidays are a good moment to appreciate how far that has come. Teams get to take the week off because protection for new users no longer depends on how many people are at their desks.&lt;/p&gt;
+&lt;p&gt;If you’re worried about your platform being prepared for the holidays, I’d love to chat. If you’re on call — I hope it’s a quiet week 🙏&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>https://stevenmacchia.com/writing/most-companies-see-only-one-stage-of-a-harm/</id>
     <title>Most companies see only one stage of a harm</title>
@@ -316,188 +486,5 @@
 &lt;p&gt;&lt;a href=&quot;https://lnkd.in/ewnyJr26&quot;&gt;https://lnkd.in/ewnyJr26&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;What's on your reading list this weekend?&lt;/p&gt;
 &lt;p&gt;#TrustAndSafety #OnlineSafety #GamingSafety #AgeAssurance #ChildSafety&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/watch-the-rate-not-the-volume/</id>
-    <title>Watch the rate, not the volume</title>
-    <link href="https://stevenmacchia.com/writing/watch-the-rate-not-the-volume/"/>
-    <published>2026-10-02T15:37:22.135Z</published>
-    <updated>2026-10-02T15:37:22.135Z</updated>
-    <summary>In live sports chat, volume swings hard while the rate of abusive content tends to hold steady. Alert on rate jumps to spot raids, and slow down new accounts instead of locking the room.</summary>
-    <content type="html">&lt;p&gt;Kenzie Wilson at Stream published a super interesting article with a week of moderation data from live sports chat during the NFL season. (A guilty pleasure read, because I love football)&lt;/p&gt;
-&lt;p&gt;Chat volume swung 7.5x across a single day, but the rate of racist content stayed between 65 and 100 per 1,000 enforcement actions at every hour. Game day added about 3%.&lt;/p&gt;
-&lt;p&gt;Kenzie's takeaway is that most of this comes down to capacity and configuration, and I agree. A steady rate also makes a good baseline. On a high volume night, volume goes up and the rate stays put. If the rate for one category climbs while volume is normal, that usually means something coordinated, like a raid or a group targeting one player.&lt;/p&gt;
-&lt;p&gt;I'd set up an alert on that rate. Something simple works to start: if a category sits well above its usual level for that hour for 15 minutes or so, page whoever's on call.&lt;/p&gt;
-&lt;p&gt;When it goes off, locking the room isn't a great first move in the middle of a big game. It punishes thousands of fans for what a few hundred accounts are doing. Kenzie found about half the accounts flagged each day are new, so I'd start by slowing down posting for accounts less than a week old. That catches most of the people causing it and leaves everyone else alone.&lt;/p&gt;
-&lt;p&gt;To know if it's working, I'd look at how fast the team acts once an alert goes off, and how many alerts turn out to be real coordinated activity. If most of them end up being a reaction to something in the game, the threshold is set too low.&lt;/p&gt;
-&lt;p&gt;Thanks to Kenzie for sharing real numbers!&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/run-the-abuse-pre-mortem-at-design-review/</id>
-    <title>Run the abuse pre-mortem at design review</title>
-    <link href="https://stevenmacchia.com/writing/run-the-abuse-pre-mortem-at-design-review/"/>
-    <published>2026-10-02T14:21:28.903Z</published>
-    <updated>2026-10-02T14:21:28.903Z</updated>
-    <summary>At design review, changing a default is a quick edit. After launch it means taking something away. T&amp;S earns the invite by being selective and fast, and accepted risks get an owner and a date.</summary>
-    <content type="html">&lt;p&gt;The best time to run an abuse pre-mortem, the session where a team works out how a feature could be misused before it ships, is at design review.&lt;/p&gt;
-&lt;p&gt;At that point, changing a default is easy. If new accounts shouldn't be able to message strangers, or should have a lower gifting cap in their first week, it's a quick edit to the spec. Once the feature has shipped and people are using it, the same change means taking something away from users, and that's a much harder decision to get through.&lt;/p&gt;
-&lt;p&gt;Being invited that early is something T&amp;amp;S earns. It means being selective: full reviews for launches that let strangers contact each other, move money or items between users, expose location, or change what minors can do, and a short checklist for everything else. It also means answers that come back in days. A review that slows every release won't stay in the launch plan for long.&lt;/p&gt;
-&lt;p&gt;Some safeguards cost the feature its own metric. A gifting limit on new accounts will reduce gifting, and buy-in is difficult (revenue is king). Agreeing the exit criteria up front keeps the follow-up simple.&lt;/p&gt;
-&lt;p&gt;If a launch goes ahead with a known risk, the person who owns the product outcome signs off on it, with a date to revisit. T&amp;amp;S makes sure the risk is in front of them when they decide, and takes it to the exec who owns safety risk when it's too serious to be one person's call.&lt;/p&gt;
-&lt;p&gt;For the program itself, one method is to track how many incidents in a features' first 90 days the review predicted, and how many accepted risks turned into incidents. If that second number keeps climbing, risks are being accepted at too low a level.&lt;/p&gt;
-&lt;p&gt;I built a free tool for running a pre-mortem at design stage. Link in the comments.&lt;/p&gt;
-&lt;p&gt;#TrustAndSafety #SafetyByDesign #ProductManagement #GameDev&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/harassed-players-look-like-your-best-retained-users/</id>
-    <title>Harassed players look like your best-retained users</title>
-    <link href="https://stevenmacchia.com/writing/harassed-players-look-like-your-best-retained-users/"/>
-    <published>2026-10-01T18:57:24.344Z</published>
-    <updated>2026-10-01T18:57:24.344Z</updated>
-    <summary>Raw retention data hides the cost of toxicity because harassed players are the most engaged. A matched cohort shows it, and safety exposure belongs on the retention dashboard.</summary>
-    <content type="html">&lt;p&gt;Pull the raw retention data at most game studios and harassed players look like some of the best-retained users.&lt;/p&gt;
-&lt;p&gt;They chat more, queue more and play longer, so they run into more abuse. A team that stops there concludes toxicity doesnt hurt retention, and the safety budget conversation ends before it starts.&lt;/p&gt;
-&lt;p&gt;Studies tell us more.&lt;/p&gt;
-&lt;p&gt;Take This and Nielsen found 61% of players have skipped spending in a game because of how other players treated them (THATS A MASSIVE REVENUE HIT), and 60% have quit a match or a game over harassment. But surveys rarely move a budget. A studios own data does, if its cut correctly.&lt;/p&gt;
-&lt;p&gt;The cut that works is a matched cohort. Take new players whose early sessions included an actioned incident, and compare their 7- and 30-day return against new players with clean sessions, matched on playtime, mode, region and platform. Without the matching, the analysis measures engagement instead of harm.&lt;/p&gt;
-&lt;p&gt;The same blind spot affects enforcement on high-value players. Banning a top spender hits the revenue report the next day, while the players they drove away stay invisible unless someone builds the cohort.&lt;/p&gt;
-&lt;p&gt;Numbers worth tracking:&lt;/p&gt;
-&lt;p&gt;- Share of new players whose first five matches include an actioned incident&lt;/p&gt;
-&lt;p&gt;- D7 and D30 return for exposed new players vs the matched group&lt;/p&gt;
-&lt;p&gt;- Voice chat opt-out rate in a players first week&lt;/p&gt;
-&lt;p&gt;etc.&lt;/p&gt;
-&lt;p&gt;Safety exposure belongs as a standard cut on the retention dashboard, owned jointly by T&amp;amp;S and data teams and reviewed alongside every other churn driver. Surface level metrics don't tell the whole story.&lt;/p&gt;
-&lt;p&gt;2023 Take This + Nielsen study in comments&lt;/p&gt;
-&lt;p&gt;#TrustAndSafety #GameDev #Userretention #CommunityManagement&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/a-proper-introduction/</id>
-    <title>A proper introduction</title>
-    <link href="https://stevenmacchia.com/writing/a-proper-introduction/"/>
-    <published>2026-10-01T13:19:16.614Z</published>
-    <updated>2026-10-01T13:19:16.614Z</updated>
-    <summary>Who Steven is and what to expect: T&amp;S news with a practitioner's context, focused on child safety, age assurance, gaming and platform compliance, plus free tools.</summary>
-    <content type="html">&lt;p&gt;With so many new connections and followers over the past couple of weeks since posting about the state of Trust &amp;amp; Safety, a proper introduction may be due.&lt;/p&gt;
-&lt;p&gt;I am Steven Macchia, a Trust and Safety and compliance leader with more than 10 years of experience protecting users in online communities, mostly in social media, gaming, and user-generated content. I have built safety functions from the ground up, led global regulatory compliance, and worked closely on child safety and youth protection.&lt;/p&gt;
-&lt;p&gt;Why I decided to start writing on LinkedIn:&lt;/p&gt;
-&lt;p&gt;The online safety landscape is moving faster than ever. New laws are taking effect, regulators are acting on them, platforms are changing their policies, and new threats keep appearing. All of this is happening at once and is spread across dozens of sources.&lt;/p&gt;
-&lt;p&gt;Practitioners rarely have time to track all of it, but every piece of it affects the work.&lt;/p&gt;
-&lt;p&gt;My goal is simple: one clear, reliable place to see what changed in Trust and Safety and why it matters.&lt;/p&gt;
-&lt;p&gt;What you can expect here&lt;/p&gt;
-&lt;p&gt;- Regular posts on the most important Trust and Safety, online safety, and regulatory news&lt;/p&gt;
-&lt;p&gt;- Context and perspective from someone who gets their hands dirty with work, not just headlines&lt;/p&gt;
-&lt;p&gt;- A particular focus on child safety, age assurance, gaming, and platform compliance&lt;/p&gt;
-&lt;p&gt;- Free resources, including T&amp;amp;S Workbench, my set of tools for Trust and Safety professionals at stevenmacchia.com (WIP)&lt;/p&gt;
-&lt;p&gt;I would also like to hear from you. What topics should I cover more closely? What developments are you watching? Tell me in the comments. Some of the best insights in this field come from people doing the work every day - as bad actors are continually evolving.&lt;/p&gt;
-&lt;p&gt;#TrustAndSafety #OnlineSafety #ChildSafety #Compliance #ContentModeration&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/why-early-grooming-detection-matters/</id>
-    <title>Why early grooming detection matters</title>
-    <link href="https://stevenmacchia.com/writing/why-early-grooming-detection-matters/"/>
-    <published>2026-09-30T22:59:48.148Z</published>
-    <updated>2026-09-30T22:59:48.148Z</updated>
-    <summary>Tools that help platforms spot grooming early protect kids and the communities around them.</summary>
-    <content type="html">&lt;p&gt;This is why what Aiba is building matters. Tools that help platforms spot grooming early protect kids and the communities around them.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/launches-get-a-security-review-almost-none-get-an-abuse-review/</id>
-    <title>Launches get a security review. Almost none get an abuse review.</title>
-    <link href="https://stevenmacchia.com/writing/launches-get-a-security-review-almost-none-get-an-abuse-review/"/>
-    <published>2026-09-30T20:08:15.901Z</published>
-    <updated>2026-09-30T20:08:15.901Z</updated>
-    <summary>Introducing the free abuse pre-mortem: 12 questions, rated risks, safeguards with owners in priority order, likely laws, and a launch plan for Jira, Linear or GitHub.</summary>
-    <content type="html">&lt;p&gt;Most product launches get a security review. Almost none get an abuse review: who will misuse this, how, and what do we ship on day one to stop it.&lt;/p&gt;
-&lt;p&gt;So I built a free tool that does one in about three minutes.&lt;/p&gt;
-&lt;p&gt;You answer 12 plain questions about what you're building and who uses it.&lt;/p&gt;
-&lt;p&gt;It gives you:&lt;/p&gt;
-&lt;p&gt;→ The abuse risks that apply, rated by how severe and how likely&lt;/p&gt;
-&lt;p&gt;→ The safeguards to ship before launch, with an owner for each, in priority order&lt;/p&gt;
-&lt;p&gt;→ The laws that likely apply in your markets&lt;/p&gt;
-&lt;p&gt;→ A launch plan you can send straight to Jira, Linear or GitHub&lt;/p&gt;
-&lt;p&gt;It runs in your browser. Nothing you type leaves your device. (Unless you opt-in to Claude functionality on some tools)&lt;/p&gt;
-&lt;p&gt;No sign-up.There are worked examples for a marketplace, a dating app, a teen social app and a few others if you'd rather look before you answer anything.&lt;/p&gt;
-&lt;p&gt;Its part of a larger project Ill share more of soon. For now Id like to know where this one is wrong: which risks are missing, which safeguards are naive, what a real launch review would ask that this doesn't.&lt;/p&gt;
-&lt;p&gt;Link in the first comment.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/grooming-is-a-pattern-not-a-message/</id>
-    <title>Grooming is a pattern, not a message</title>
-    <link href="https://stevenmacchia.com/writing/grooming-is-a-pattern-not-a-message/"/>
-    <published>2026-09-30T14:22:08.427Z</published>
-    <updated>2026-09-30T14:22:08.427Z</updated>
-    <summary>Responses build as signals stack on adult-to-minor contact, with thresholds tested on past cases, a queue worked by risk, privacy limits agreed up front, and four numbers that show it works.</summary>
-    <content type="html">&lt;p&gt;Grooming in games almost never shows up in one message. It shows up as a pattern. An adult account friends a lot of younger players it has no connection to, gifts in-game currency early, asks about parents, moves the conversation to private voice, and eventually pushes for another app.&lt;/p&gt;
-&lt;p&gt;Each step can be innocent on its own, so the response has to build as signals stack. One signal on an adult-to-minor contact gets logged. Two or more in a short window add friction: gifting limits, a safety prompt, no new private channels. An off-platform request after that restricts contact and sends the full history to a trained reviewer.&lt;/p&gt;
-&lt;p&gt;Those thresholds should come from data, not instinct. Test them against past confirmed cases and past false alarms, set them where precision holds and the review team can keep pace, and revisit them every quarter, because offenders learn what triggers friction and route around it.&lt;/p&gt;
-&lt;p&gt;The hard calls happen when flagged relationships outnumber reviewers. Protective actions stay automatic through those weeks, and the queue gets worked by risk, starting with off-platform requests and players under 13. A restricted account waiting a day for review is a cost worth paying.&lt;/p&gt;
-&lt;p&gt;Privacy sets the other boundary. Limit pattern detection to adult-to-minor pairs, start with metadata before message content, agree retention limits with legal before launch, and check each region, since rules on scanning private messages vary, especially in the EU.&lt;/p&gt;
-&lt;p&gt;Four numbers show whether it works: time from first signal to protective action, share of confirmed cases caught before the off-platform move, precision at each step, and how long high-risk cases wait for review.&lt;/p&gt;
-&lt;p&gt;All of this gets tested the day a regulator, a parent or a court asks why a specific account was or wasnt restricted. That question is only answerable if one person owned the thresholds, each change was written down with the numbers behind it, and the decision to report to law enforcement was made by people trained for it.&lt;/p&gt;
-&lt;p&gt;#TrustAndSafety #ChildSafety #OnlineSafety #Gaming #ContentModeration&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/nudify-apps-harm-no-single-platform-sees-in-full/</id>
-    <title>Nudify apps: harm no single platform sees in full</title>
-    <link href="https://stevenmacchia.com/writing/nudify-apps-harm-no-single-platform-sees-in-full/"/>
-    <published>2026-09-29T18:46:20.700Z</published>
-    <updated>2026-09-29T18:46:20.700Z</updated>
-    <summary>The image is made on one service, the tool promoted on another and the harm lands on a third. That's why cross-platform signal sharing through Lantern matters.</summary>
-    <content type="html">&lt;p&gt;Nudify apps are a growing problem, and a clear example of harm no single platform sees in full. The image gets made on one service, the tool gets promoted on another, and the harm lands on a third.&lt;/p&gt;
-&lt;p&gt;Thats why signal sharing through Lantern matters. Glad to see the Tech Coalition getting this in front of a wider audience.  👏&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/age-assurance-what-should-each-check-unlock/</id>
-    <title>Age assurance: what should each check unlock?</title>
-    <link href="https://stevenmacchia.com/writing/age-assurance-what-should-each-check-unlock/"/>
-    <published>2026-09-29T18:13:24.004Z</published>
-    <updated>2026-09-29T18:13:24.004Z</updated>
-    <summary>The method matters less than what each level of assurance lets a user do. Errors aren't equal, accounts change hands, and someone has to own the thresholds.</summary>
-    <content type="html">&lt;p&gt;Most of the debate about age assurance in games is about which method to use. Face scans, IDs, parental consent. I think the more important question is what each one should let a user do.&lt;/p&gt;
-&lt;p&gt;Some methods that I've seen used and work: A birthday typed in at signup gets you locked-down defaults and not much else. An age estimate can open up text and voice chat with people your own age. Anything that lets an adult reach a minor privately should need a verified account or a parents sign-off. Friction goes where the risk is, and most users never feel it. (Obviously context and platform matter TREMENDOUSLY)&lt;/p&gt;
-&lt;p&gt;None of these methods is perfect, and the mistakes aren't equal. Put an adult in a teen group and they get annoyed, and some borrow a younger relatives account. Put a 15-year-old in an adult group and every protection built for them is gone. Optimizing for 13, 16 and 18 becomes one of the most important points.&lt;/p&gt;
-&lt;p&gt;Most age checks happen once, at sign-up or when a feature unlocks, but accounts don't stay with one person. They get shared, sold, or passed down to a younger sibling, and months later the person playing no longer matches the age on file.&lt;/p&gt;
-&lt;p&gt;Banning every account that looks off would hit a lot of legitimate users, and doing nothing leaves the gap open - these are off the table for most programs anyway. We can do way better. The better move is to put the account back on safer defaults right away and ask for a stronger check. The kid stays protected while it gets sorted out.&lt;/p&gt;
-&lt;p&gt;Someone also has to own these lines. Where the thresholds sit, and what evidence each one needs, affects product, safety, legal and privacy all at once. If nobody owns it, each team nudges it toward its own goals and nobody notices the drift. It deserves the same sign-off process as a policy change.&lt;/p&gt;
-&lt;p&gt;And completion rate is a weak metric on its own. Id rather know how many accounts in teen groups turn out to be adults, how many kids end up in adult groups, and how long it takes to catch an account thats changed hands.&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/the-era-of-voluntary-child-safety-is-ending/</id>
-    <title>The era of voluntary child safety is ending</title>
-    <link href="https://stevenmacchia.com/writing/the-era-of-voluntary-child-safety-is-ending/"/>
-    <published>2026-09-29T11:45:56.591Z</published>
-    <updated>2026-09-29T11:45:56.591Z</updated>
-    <summary>India's push for age checks, Florida's case against OpenAI, Copilot data labeling, TikTok's Alabama settlement and Meta's New Mexico verdict. The question has moved from &quot;do you have a policy?&quot; to &quot;can you prove it works?&quot;</summary>
-    <content type="html">&lt;p&gt;The era of voluntary child safety is ending. Courts, attorneys general and regulators are turning platform promises into binding obligations. AI products are now in scope too. Here's what I'm reading this morning:&lt;/p&gt;
-&lt;p&gt;1/ India The Supreme Court said protections for under-18s on social media must carry legal force. The government is now looking at using the IT Intermediary Rules to require age verification and parental consent.&lt;/p&gt;
-&lt;p&gt;→ Another major market moves toward mandatory age assurance.&lt;/p&gt;
-&lt;p&gt;🔗 &lt;a href=&quot;https://lnkd.in/eb2cHuyR&quot;&gt;https://lnkd.in/eb2cHuyR&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;2/ Florida vs. ChatGPT Floridas AG asked a court to temporarily halt ChatGPT development, citing COPPA violations and weak guardrails for minors.&lt;/p&gt;
-&lt;p&gt;→ AGs now treat GenAI like social platforms. AI age gating and safety evals need the same rigor as feeds.&lt;/p&gt;
-&lt;p&gt;🔗 &lt;a href=&quot;https://lnkd.in/e9NPz8ag&quot;&gt;https://lnkd.in/e9NPz8ag&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;3/ Copilot data labeling 404 Media reports that Prolific contractors review Microsoft Copilot prompts and images for quality tuning. Many are sexual, and some involve minors.&lt;/p&gt;
-&lt;p&gt;→ Data labeling is moderation work. It needs the same wellbeing support and escalation paths.&lt;/p&gt;
-&lt;p&gt;🔗 &lt;a href=&quot;https://lnkd.in/e_5n5E4W&quot;&gt;https://lnkd.in/e_5n5E4W&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;4/ TikTok and Alabama TikTok settled for at least $100M. It agreed to a 2-hour daily limit for minors, overnight restrictions and stronger parental controls.&lt;/p&gt;
-&lt;p&gt;→ Settlements are now writing product requirements. Expect other states to ask for the same terms.&lt;/p&gt;
-&lt;p&gt;🔗 &lt;a href=&quot;https://lnkd.in/eKZKXSxu&quot;&gt;https://lnkd.in/eKZKXSxu&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;5/ Meta in New Mexico A jury found Meta violated state consumer law more than 43M times with deceptive privacy claims. The penalty hearing is on Oct 1.&lt;/p&gt;
-&lt;p&gt;→ Your public safety claims are litigation evidence. What comms says has to match what enforcement actually does.&lt;/p&gt;
-&lt;p&gt;🔗 &lt;a href=&quot;https://lnkd.in/enTemq7Z&quot;&gt;https://lnkd.in/enTemq7Z&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;The common thread: the question used to be Do you have a policy? Now its Can you prove it works? Which of these hits your roadmap first?&lt;/p&gt;
-&lt;p&gt;#TrustAndSafety #ContentModeration #OnlineSafety #ChildSafety #AISafety #AgeAssurance&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>https://stevenmacchia.com/writing/games-are-where-kids-socialize-now-and-regulators-know-it/</id>
-    <title>Games are where kids socialize now, and regulators know it</title>
-    <link href="https://stevenmacchia.com/writing/games-are-where-kids-socialize-now-and-regulators-know-it/"/>
-    <published>2026-09-28T21:14:34.710Z</published>
-    <updated>2026-09-28T21:14:34.710Z</updated>
-    <summary>Grooming builds over weeks and usually moves off-platform. Protections that work act earlier and limit who can reach a child. Measure prevented contact, not just removals.</summary>
-    <content type="html">&lt;p&gt;Games have become one of the main places kids socialize online, and regulators and courts are starting to treat them that way.&lt;/p&gt;
-&lt;p&gt;In April, Australia's eSafety Commissioner sent legal notices to Roblox, Minecraft, Fortnite and Steam asking what they are doing to prevent grooming. The regulator noted that offenders often make first contact in a game and then move children to private messaging apps. In the US, LA County sued Roblox in February, and several state attorneys general have reached settlements with the company. The consolidated federal case over child abuse claims now includes 182 lawsuits.&lt;/p&gt;
-&lt;p&gt;Grooming in games rarely shows up in a single message. It builds over weeks through friend requests, gifted in-game currency, requests to keep things private, and eventually a push to move to another app. Moderation that reviews messages one at a time misses most of that.&lt;/p&gt;
-&lt;p&gt;So the protections most likely to work act earlier and look at patterns. Roblox now requires a facial age check to use chat, and adults can't message users under 16 by default. That limits who can reach a child in the first place. And because the riskiest step happens off-platform, sharing warning signs between platforms matters too. The Tech Coalition's Lantern program was built for that, and Roblox and Discord were among its founding members.&lt;/p&gt;
-&lt;p&gt;The gaming companies that make real progress here will be the ones that measure how often risky contact is prevented, alongside how much content gets removed.&lt;/p&gt;</content>
   </entry>
 </feed>
